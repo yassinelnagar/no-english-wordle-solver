@@ -1,0 +1,4 @@
+# wordle.py needs only the Python standard library.
+# solver.py and learner.py need numpy; matplotlib is optional (charts).
+numpy>=1.21
+matplotlib>=3.5
